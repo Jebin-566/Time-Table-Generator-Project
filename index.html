@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Automatic Time Table Generator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Automatic Time Table Generator</h1>
+
+    <label><h3>Number of Subjects</h3></label><br>
+    <input type="number" id="subjectCount" value="3">
+    <button onclick="createSubjects()">Add Subjects</button>
+
+    <div id="subjectBox"></div>
+
+    <br>
+    <button onclick="generate()">Generate Timetable</button>
+
+    <br><br>
+
+    <table id="timetable">
+        <thead>
+            <tr id="headRow"></tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

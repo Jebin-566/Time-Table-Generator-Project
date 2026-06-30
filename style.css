@@ -1,0 +1,46 @@
+body {
+    font-family: Arial;
+    background: #bddeff;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+    margin-top: 30px;
+    background: rgb(185, 216, 255);
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 0 10px rgb(0, 0, 0);
+}
+
+input, select, button {
+    padding: 8px;
+    margin: 5px;
+}
+
+button {
+    background: #2cff9d;
+    color: rgb(2, 2, 2);
+    border:none;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+.vertical {
+    writing-mode: vertical-rl;
+    text-orientation: upright;
+    font-weight: bold;
+    background: rgb(185, 216, 255);
+    width: 40px;
+}
